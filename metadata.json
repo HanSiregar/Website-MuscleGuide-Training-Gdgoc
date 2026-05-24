@@ -1,0 +1,10 @@
+{
+  "name": "MuscleGuide AI",
+  "description": "Platform fitness interaktif untuk membantu pembentukan tubuh dan peningkatan massa otot melalui panduan latihan personal, kalkulator kebugaran, rencana nutrisi, dan pelacak progres bertenaga AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
